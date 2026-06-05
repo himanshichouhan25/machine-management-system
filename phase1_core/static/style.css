@@ -1,0 +1,278 @@
+/* ---------- RESET ---------- */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- BODY ---------- */
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* ---------- NAVBAR ---------- */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #60a5fa;
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+    text-align: center;
+    margin-top: 80px;
+}
+
+.hero h1{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero p{
+    color: #cbd5e1;
+    font-size: 20px;
+}
+
+/* ---------- HERO BUTTONS ---------- */
+
+.hero-buttons{
+    margin-top: 30px;
+}
+
+.hero-buttons button{
+    margin: 10px;
+}
+
+/* ---------- CARDS ---------- */
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 280px;
+    padding: 35px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.icon{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.card h3{
+    margin-bottom: 10px;
+}
+
+/* ---------- BUTTONS ---------- */
+
+button{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* ---------- FORMS ---------- */
+
+form{
+    width: 550px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* ---------- TABLE ---------- */
+
+table{
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th{
+    background: #2563eb;
+    color: white;
+    padding: 15px;
+}
+
+td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover{
+    background: #f1f5f9;
+}
+
+/* ---------- FLASH MESSAGE ---------- */
+
+.flash-message{
+    color: #4ade80;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer{
+    text-align: center;
+    margin-top: 80px;
+    padding: 20px;
+    color: #cbd5e1;
+}
+/* ---------- PAGE TITLE ---------- */
+
+.page-title{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* ---------- STATUS BADGES ---------- */
+
+.status-running{
+
+    color: #22c55e;
+
+    font-weight: bold;
+
+}
+
+
+.status-maintenance{
+
+    color: #eab308;
+
+    font-weight: bold;
+
+}
+
+
+.status-stopped{
+
+    color: #ef4444;
+
+    font-weight: bold;
+
+}
+
+
+
+/* ---------- ACTION BUTTONS ---------- */
+
+.update-btn{
+
+    background: #f59e0b;
+
+}
+
+
+.update-btn:hover{
+
+    background: #d97706;
+
+}
+
+
+.delete-btn{
+
+    background: #dc2626;
+
+}
+
+
+.delete-btn:hover{
+
+    background: #b91c1c;
+
+}
+.page-title{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 20px;
+
+}

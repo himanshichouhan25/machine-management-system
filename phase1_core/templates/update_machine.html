@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Update Machine</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <h1>Update Machine ✏️</h1>
+
+
+    <form method="POST">
+
+
+        <label>Machine ID</label>
+
+        <input type="text" name="machine_id" value="{{ machine[1] }}" required>
+
+        <br><br>
+
+
+
+        <label>Machine Name</label>
+
+        <input type="text" name="machine_name" value="{{ machine[2] }}" required>
+
+        <br><br>
+
+
+
+        <label>Model Number</label>
+
+        <input type="text" name="model_number" value="{{ machine[3] }}" required>
+
+        <br><br>
+
+
+
+        <label>Arrival Date</label>
+
+        <input type="date" name="arrival_date" value="{{ machine[4] }}" required>
+
+        <br><br>
+
+
+
+        <label>Problem</label>
+
+        <input type="text" name="problem" value="{{ machine[5] }}" required>
+
+        <br><br>
+
+
+
+        <label>Status</label>
+
+        <select name="status">
+
+            <option {% if machine[6] == 'Running' %} selected {% endif %}>Running</option>
+
+            <option {% if machine[6] == 'Maintenance' %} selected {% endif %}>Maintenance</option>
+
+            <option {% if machine[6] == 'Stopped' %} selected {% endif %}>Stopped</option>
+
+        </select>
+
+        <br><br>
+
+
+
+        <button type="submit">
+
+            Update Machine
+
+        </button>
+
+    </form>
+
+</body>
+
+</html>

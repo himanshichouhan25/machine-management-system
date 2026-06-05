@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Add Machine</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            🏭 Machine Manager
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/machines">Home</a>
+
+            <a href="/add-machine">Add Machine</a>
+
+            <a href="/view-machines">View Machines</a>
+
+        </div>
+
+    </nav>
+
+
+    <h1 class="page-title">
+
+        Add Machine 🔧
+
+    </h1>
+
+
+    <form method="POST">
+
+        <label>Machine ID</label>
+
+        <input type="text" name="machine_id" required>
+
+
+        <label>Machine Name</label>
+
+        <input type="text" name="machine_name" required>
+
+
+        <label>Model Number</label>
+
+        <input type="text" name="model_number" required>
+
+
+        <label>Arrival Date</label>
+
+        <input type="date" name="arrival_date" required>
+
+
+        <label>Problem</label>
+
+        <input type="text" name="problem" required>
+
+
+        <label>Status</label>
+
+        <select name="status">
+
+            <option>Running</option>
+
+            <option>Maintenance</option>
+
+            <option>Stopped</option>
+
+        </select>
+
+
+        <button type="submit">
+
+            Add Machine
+
+        </button>
+
+    </form>
+
+</body>
+
+</html>
